@@ -1,0 +1,11 @@
+
+
+
+procedure inputData();
+
+while (!validasi);
+read data.namaPelanggan
+read data.nomorTelepon
+read data.layanan
+read data.berat
+

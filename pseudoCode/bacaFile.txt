@@ -1,0 +1,23 @@
+
+
+
+
+Kamus data : 
+
+
+
+
+Algoritma :
+
+procedure bacaFile(data,i);
+    open file "data_loundry.txt"
+    i = 0
+
+    if !file then{
+        make file "data_loundry.txt"
+    }
+    while !feof(file){
+        read(file,id,nama,)
+        simpan data[i]
+        i = i + 1;
+    }
